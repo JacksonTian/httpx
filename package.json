@@ -26,7 +26,7 @@
     "c8": "^8.0.1",
     "eslint": "^10.5.0",
     "globals": "^17.0.0",
-    "mocha": "^10",
+    "mocha": "^12",
     "socks-proxy-agent": "^10",
     "socksv5": "^0.0.6"
   },
